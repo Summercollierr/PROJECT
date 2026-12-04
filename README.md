@@ -5,5 +5,6 @@ For this project I will be using my own data.
 
 
 To work this notebook, you will need to download two files, Raw_data2.csv and LOI_DATA(LOI_data).csv.   
+The Final Manuscript is also available to see data interpretation. It is located under the main page in its own file labeled FINAL_MANUSCRIPT_COLLIER. 
 
 Measuring pyrite and sediment grain size helps us understand the processes that influence long-term carbon sequestration in SAV sediments. Pyrite (FeS₂) formation is associated with microbial sulfate reduction, which contributes to alkalinity production and can support inorganic carbon storage. Grain size influences sediment permeability, organic matter retention, and the availability of reactive iron needed for pyrite formation. Together, these measurements help determine how sediment characteristics and salinity influence carbon burial and long-term carbon storage across the Chesapeake Bay salinity gradient. The final goal of this project is to be able to couple the geochemical analysis with above-ground carbon content derived from satellite imagery to then be able to estimate carbon burial rates. 
